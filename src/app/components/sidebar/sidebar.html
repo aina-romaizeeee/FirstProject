@@ -1,0 +1,44 @@
+<p>sidebar works!</p>
+
+<div class="app-layout">
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+    <div class="sidebar-logo">
+      <span class="logo-text">PUBLIC BANK</span>
+    </div>
+
+    <div class="sidebar-search">
+      <button class="search-btn">🔍 Search</button>
+    </div>
+
+    <nav class="sidebar-nav">
+      <ul>
+        <li class="nav-item active" >
+          <nav>
+          <a routerLink="/" routerLinkActive="active"> 🛖 Dashboard</a>
+          </nav>
+        </li>
+        <li class="nav-item active">
+          <nav>
+            <a routerLink="/inbox" routerLinkActive="active"> 📨 Inbox</a>
+          </nav>
+        </li>
+        <li class="nav-item active" (click)="currentView('help')">
+          <nav>
+            <a routerLink="/help" routerLinkActive="active">❔ Help</a>
+          </nav>
+        </li>
+        <li class="nav-item active" (click)="currentView('account')">
+          <nav>
+            <a routerLink="/account" routerLinkActive="active"> 👩 Account</a>
+          </nav>
+        </li>
+        <li class="nav-item active" (click)="currentView('login')">
+          <nav>
+            <a routerLink="/login" routerLinkActive="active"> 📥 Login</a>
+          </nav>
+        </li>
+      </ul>
+    </nav>
+  </aside>
