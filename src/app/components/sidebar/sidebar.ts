@@ -17,6 +17,8 @@ export class SidebarComponent {
    typeView:any = 'inbox'
 
 
+
+   
   router = inject(Router);
    
   goTo(page: string) {
