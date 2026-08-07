@@ -1,0 +1,64 @@
+.stretch {
+    animation-name: stretch;
+    animation-duration: 1.5s;
+    animation-timing-function: ease-in-out;
+    animation-fill-mode: both;
+}
+
+@keyframes stretch {
+    0% { transform: scaleX(1) scaleY(1); }
+    20% { transform: scaleX(1.15) scaleY(0.85); }
+    50% { transform: scaleX(0.95) scaleY(1.05); }
+    100% { transform: scaleX(1) scaleY(1); }
+}
+.animate_animated.anime_bounce {
+    --animate-duration: 2s;
+}
+
+:root{
+    --animate-duration: 8000ms;
+    --animate-delay: 0.9s;
+}
+
+
+
+.my-element {
+    display: inline-block;
+    margin: 0 0.5rem;
+    animation: bounce;
+    animation-duration: 2s;
+}
+:host {
+  display: block;
+  height: 200px;
+}
+.leave-container {
+  border: 1px solid #dddddd;
+  margin-top: 1em;
+  padding: 20px;
+  font-weight: bold;
+  font-size: 20px;
+  opacity: 1;
+  transition: opacity 200ms ease-in;
+  @starting-style {
+    opacity: 0;
+  }
+}
+.leave-container p {
+  margin: 0;
+}
+.leaving {
+  opacity: 0;
+  transform: translateY(20px);
+  transition:
+    opacity 500ms ease-out,
+    transform 500ms ease-out;
+}
+.toggle-btn {
+  background: transparent;
+  border: 1px solid var(--primary-contrast, black);
+  color: var(--primary-contrast, black);
+  padding: 10px 24px;
+  border-radius: 8px;
+  cursor: pointer;
+}

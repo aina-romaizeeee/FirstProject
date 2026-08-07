@@ -16,12 +16,7 @@ import { LoginComponent } from './components/login/login';
     CommonModule,
     SidebarComponent,
     NavbarComponent,
-    DashboardComponent,
-    InboxComponent,
-    HelpComponent,
-    AccountComponent,
     RouterOutlet,
-    LoginComponent
 ],
   templateUrl: './app.html',
   styleUrls: ['./app.css']

@@ -5,7 +5,7 @@ import { RouterOutlet, RouterModule, Router } from "@angular/router";
 @Component({
   standalone: true,
   selector: 'app-sidebar',
-  imports: [CommonModule, RouterOutlet, RouterModule],
+  imports: [CommonModule, RouterModule],
   templateUrl: './sidebar.html',
   styleUrl: './sidebar.css'
 })
