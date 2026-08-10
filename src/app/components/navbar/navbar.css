@@ -49,6 +49,13 @@ html, body {
   z-index: 1000;
 }
 
+.creative-header .logo {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  margin: 0;
+}
+
 .creative-header ul {
   list-style: none;
   margin: 0;

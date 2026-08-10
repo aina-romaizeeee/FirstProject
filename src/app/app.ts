@@ -8,6 +8,8 @@ import { HelpComponent } from './components/help/help';
 import { AccountComponent } from './components/account/account';
 import { RouterOutlet } from "@angular/router";
 import { LoginComponent } from './components/login/login';
+import { HomeAnimationComponent } from './components/home/animation/animation';
+import { ProductsComponent } from './components/products/products';
 
 @Component({
   selector: 'app-root',

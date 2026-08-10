@@ -8,4 +8,6 @@ import { RouterLink } from "@angular/router";
   styleUrls: ['./navbar.css'],
   imports: [RouterLink],
 })
-export class NavbarComponent {}
+export class NavbarComponent {
+  
+}
