@@ -1,5 +1,8 @@
-
 <ng-container>
     <p>account works!</p>
     <div class="page"><h2>👩Account </h2></div>
 </ng-container>
+<my-popup
+  [message]="popupMessage"
+  (closed)="onPopupClosed()"
+></my-popup>
