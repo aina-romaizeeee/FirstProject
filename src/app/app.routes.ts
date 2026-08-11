@@ -6,6 +6,8 @@ import { HelpComponent } from './components/help/help';
 import { AccountComponent } from './components/account/account';
 import { LoginComponent } from './components/login/login';
 import { HomeAnimationComponent } from './components/home/animation/animation';
+import { ProductsComponent } from './components/products/products';
+
 
 export const routes: Routes = [
   { path: '', pathMatch: 'full', redirectTo: 'dashboard' },
@@ -16,4 +18,5 @@ export const routes: Routes = [
   { path: 'account', component: AccountComponent },
   { path: 'login', component: LoginComponent },
   { path: 'home/animation', component: HomeAnimationComponent },
+  { path: 'products', component: ProductsComponent }
 ];
